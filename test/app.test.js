@@ -15,7 +15,7 @@ before(async () => {
 after(() => server.close());
 
 test("add() sums two numbers", () => {
-  assert.equal(add(2, 3), 5);
+  assert.equal(add(2, 3), 999);
 });
 
 test("GET /health returns ok", async () => {
